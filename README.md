@@ -1,5 +1,8 @@
 # Trackora: Music Record Store Management System
 
+**Author:** Mateus Fonseca Campos  
+**Email:** mateusff8@gmail.com
+
 Trackora is a full-stack, cloud-native Information System designed for managing a vinyl record store. It integrates a React-based frontend with a FastAPI backend, leveraging the Discogs API for real-world metadata and AWS for automated, scalable infrastructure.
 
 ## 🚀 Features
